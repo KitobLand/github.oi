@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Онлайн Библиотека</title>
+    <style>
+        /* -------------------- Общие стили -------------------- */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #09ebb2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* -------------------- Верхняя панель -------------------- */
+        header {
+            background-color: #4CAF50; /* Зеленый цвет */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        /* Логотип */
+       
+        .logo {
+            height: 50px;
+        
+        }
+
+        /* Поиск книг */
+        .search-bar input[type="text"] {
+            padding: 7px;
+            border-radius: 5px;
+            border: none;
+            width: 300px;
+        }
+
+        .search-bar button {
+            padding: 7px 12px;
+            border-radius: 5px;
+            border: none;
+            background-color: #2e7d32;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Кнопка профиля */
+        .profile-btn {
+            background-color: #2e7d32;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* -------------------- Раздел книг -------------------- */
+        main {
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .book-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .book-card {
+            background-color: white;
+            width: 200px;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .book-card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 7px 12px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+        }
+
+        /* -------------------- Форма профиля / регистрации -------------------- */
+        .profile-form {
+            background-color: white;
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .profile-form input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .profile-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .profile-form button:hover {
+            background-color: #2e7d32;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- -------------------- Верхняя панель -------------------- -->
+<header>
+    <!-- Логотип -->
+    <div class="logo-container">
+        <!-- Положите файл logo.png в папку сайта -->
+        <!-- Если логотип имеет другое название, измените src -->
+        <img src="logo.jpg" alt="KItobLand" class="logo">
+    </div>
+
+    <!-- Поиск книг -->
+    <div class="search-bar">
+        
+        <inpu<!-- Поиск книг на чистом HTML невозможен -->
+        <!-- Для поиска можно использовать Python или JavaScript -->t type="text" placeholder="Поиск книги...">
+        <button>Найти</button>
+    </div>
+
+    <!-- Кнопка профиля -->
+    <div>
+        <a href="#profile" class="profile-btn">Профиль</a>
+    </div>
+</header>
+
+<!-- -------------------- Раздел книг -------------------- -->
+<main>
+    <h2>Книги для 1 класса</h2>
+<div class="book-section">
+        <!-- Каждая карточка книги -->
+        <div class="book-card">
+            <h3>Алифбо</h3>
+            <!-- Чтобы добавить книгу: положить alifbo.pdf в папку сайта -->
+            <a href="alifbo.pdf" target="_blank">Открыть книгу</a>
+        </div>
+
+        <div class="book-card">
+            <h3>Забони точики</h3>
+            <a href="zaboni_t.pdf" target="_blank">Открыть книгу</a>
+        </div>
+
+        <div class="book-card">
+            <h3>Математика</h3>
+            <a href="matematika.pdf" target="_blank">Открыть книгу</a>
+        </div>
+
+        <div class="book-card">
+            <h3>Санат ва мехнат</h3>
+            <a href="sanat.pdf" target="_blank">Открыть книгу</a>
+        </div>
+        
+        <div class="book-card">
+            <h3>Тарбияи ҷисмони</h3>
+            <a href="Tarbiya.pdf" target="_blank">Боз кардани китоб</a>
+        </div>
+
+
+        <div class="book-card">
+            <h3>Суруду мусики</h3>
+            <a href="suru_mus.pdf" target="_blank">Открыть книгу</a>
+        </div>
+        
+    </div>
+</main>
+
+<!-- -------------------- Профиль / Регистрация -------------------- -->
+<section id="profile">
+    <div class="profile-form">
+        <h2>Регистрация / Профиль</h2>
+        <!-- На чистом HTML невозможно сохранять данные пользователей -->
+        <!-- Для хранения используйте Python (Flask/Django) -->
+        <form method="post" action="#">
+            <input type="text" name="first_name" placeholder="Имя">
+            <input type="text" name="last_name" placeholder="Фамилия">
+            <input type="number" name="birth_year" placeholder="Год рождения">
+            <input type="text" name="profession" placeholder="Профессия">
+            <button type="submit">Зарегистрироваться / Сохранить</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
